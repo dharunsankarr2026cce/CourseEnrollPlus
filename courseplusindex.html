@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CourseEnroll+</title>
+  <link rel="stylesheet" href="courseplusstyle.css">
+</head>
+<body>
+  <div class="box">
+    <h1>CourseEnroll<span>+</span></h1>
+    <p class="sub">Select your subjects and class schedule</p>
+
+    <form id="courseForm">
+      <label>Student Name</label>
+      <input type="text" id="studentName" placeholder="e.g. Arjun K">
+
+      <label>Roll Number</label>
+      <input type="text" id="rollNo" placeholder="e.g. 26CS101">
+
+      <label>Select Subjects</label>
+      <div class="list">
+        <label class="item"><input type="checkbox" class="sub" value="Maths II" data-cr="4"> Maths II (4 Cr)</label>
+        <label class="item"><input type="checkbox" class="sub" value="Data Structures" data-cr="4"> Data Structures (4 Cr)</label>
+        <label class="item"><input type="checkbox" class="sub" value="Digital Logic" data-cr="4"> Digital Logic (4 Cr)</label>
+        <label class="item"><input type="checkbox" class="sub" value="FrontEnd Web" data-cr="3"> FrontEnd Web (3 Cr)</label>
+        <label class="item"><input type="checkbox" class="sub" value="Physics" data-cr="3"> Physics (3 Cr)</label>
+        <label class="item"><input type="checkbox" class="sub" value="DBMS" data-cr="3"> DBMS (3 Cr)</label>
+        <label class="item"><input type="checkbox" class="sub" value="Business English" data-cr="2"> Business English (2 Cr)</label>
+        <label class="item"><input type="checkbox" class="sub" value="Env. Science" data-cr="2"> Env. Science (2 Cr)</label>
+      </div>
+
+      <label>Select Schedule</label>
+      <div class="slots">
+        <label><input type="radio" name="slot" value="Morning (8:30 AM)"> Morning (8:30 AM)</label>
+        <label><input type="radio" name="slot" value="Afternoon (1:30 PM)"> Afternoon (1:30 PM)</label>
+      </div>
+
+      <div class="credit-bar">Total Credits: <strong id="totalCr">0</strong> / 24</div>
+      <p id="errorMsg" class="err"></p>
+
+      <button type="submit">Register Now</button>
+    </form>
+
+    <div id="resultBox" class="result hidden"></div>
+  </div>
+  <script src="courseplusscript.js"></script>
+</body>
+</html>
